@@ -8,5 +8,10 @@ So, I promised, at least in the title, a meditation on difficulty. That might be
 
 But to get there writing takes a difficult digital turn to restore its status as the locus of things in ways that I don't think Foucault could possibly have imagined 30 years ago. So to proceed, I'm going to first talk about identifying productive points of difficulty. And then refine those points of difficulty through something called threshold concepts. We can't yet call those a theory, but they're a group of really interesting ideas at any rate. Then I'm going to describe some specific threshold concepts through two sources that are really kind of awesome but weird. The first is the UNIX philosophy, particularly articulated by Eric S. Raymond in his book on UNIX programming. You might know Eric Raymond for his book The Cathedral and the Bazaar. Those of you who are into open source are probably familiar with that. And then another book called The Pragmatic Programmer. And I'm going to sort of situate those in three different classes that I teach, including a brand new one that I'm offering this fall. And then finally I'm going to just offer a quick plan for professional development.
 
-## 
+
+
+***
+
+### Transcript Contributors
+* Matthew Heston
 
