@@ -12,6 +12,18 @@ But to get there writing takes a difficult digital turn to restore its status as
 
 ***
 
+
+
+...So extensibility – design for the future because it will be here sooner than you think. That's been one of the great things - I've gotten to teach that webstandards class now for almost – I don't know - ten years. I started at Purdue, and - here's a funny story – I started teaching webstandards because I was teaching Flash, and once I got past the moving of circle across the stage to a timeline, I was like, ooh, I want to do some of these whiz-bang Flash sites, and then I found out they were writing all of that stuff in action script, and I was like “I'm not gonna code! I'm gonna go just teach regular web pages. That's easy!”  Right? And then that became the slow spiral down the staircase into webstandards.
+
+So I'm a product of not wanting to code, and now that's all I do.
+
+But we want to design for the future, and this was the place. Like, I was teaching Dreamweaver in my classes, and then I was irritated because every fall the office of technology would update Dreamweaver on all the computers, and all of my course materials were obsolete, and that was a pain in the neck. But what kept me up at night was not that. It was all of the students that were in the class that last semester-“Sorry guys, what I taught you doesn't matter anymore because Adobe went and changed the interface.” It's like, is there something more permanent that we can glom on to? Something that's still going to have some truth values?  And that's my kind of circling down the staircase into webstandards.
+
+But those are extensible skills. Once you get over that initial threshhold of writing to a computer for another human being, it becomes easier to accept that as the mode of discourse everywhere.
+
+Last threshhold concept- which is to refactor early and refactor often. I don't know how many of you know the verb “refactor,” but it's a good one. It's kind of like revision, but it's different from that. When we refactor a code base, what we want to have happen is the surface of the interface that a user would see, stays pretty constant. We rework the internals so that it's better, faster, easier to read, easier to extend-all of these things- but we don't disrupt the surface. And that's what I have in mind for raising these threshold concepts. How can we take all of the best things that we do in this field but refactor below the surface to come up with pedagogies that are more sustainable, that are thinking about what our students are going to do tomorrow, next week, next semester, next year. And the thing I love the best about refactoring is that we are talking about fixing the root of the problem. It goes back to those sandtraps. It's not like, “How do I get Wordpress to stop doing x?” it's “How do I get a smaller constituent difficulty that avoids x or that treats x in a way that's going to work for what I'm trying to accomplish?”
+
 ### Transcript Contributors
 * Matthew Heston
-
+* Merideth Garcia
