@@ -28,16 +28,40 @@ So let's take these things one by one and I'm going to use web standards as a so
 ***
 
 
-
-...So extensibility – design for the future because it will be here sooner than you think. That's been one of the great things - I've gotten to teach that webstandards class now for almost – I don't know - ten years. I started at Purdue, and - here's a funny story – I started teaching webstandards because I was teaching Flash, and once I got past the moving of circle across the stage to a timeline, I was like, ooh, I want to do some of these whiz-bang Flash sites, and then I found out they were writing all of that stuff in action script, and I was like “I'm not gonna code! I'm gonna go just teach regular web pages. That's easy!”  Right? And then that became the slow spiral down the staircase into webstandards.
+[34.33]
+...So extensibility – design for the future because it will be here sooner than you think. That's been one of the great things - I've gotten to teach that webstandards class now for almost – I don't know - ten years, i think. I started at Purdue, and - here's a funny story – I started teaching webstandards because I was teaching Flash, and once I got past the moving of circle across the stage to a timeline, I was like, ooh, I want to do some of these whiz-bang Flash sites, and then I found out they were writing all of that stuff in action script, and I was like “I'm not gonna code! I'm gonna go just teach regular web pages. That's easy!”  Right? And then that became the slow spiral down the staircase into webstandards.
 
 So I'm a product of not wanting to code, and now that's all I do.
 
-But we want to design for the future, and this was the place. Like, I was teaching Dreamweaver in my classes, and then I was irritated because every fall the office of technology would update Dreamweaver on all the computers, and all of my course materials were obsolete, and that was a pain in the neck. But what kept me up at night was not that. It was all of the students that were in the class that last semester-“Sorry guys, what I taught you doesn't matter anymore because Adobe went and changed the interface.” It's like, is there something more permanent that we can glom on to? Something that's still going to have some truth values?  And that's my kind of circling down the staircase into webstandards.
+But we want to design for the future, and this was the place. Like, I was teaching Dreamweaver in my classes, and then I was irritated because every fall the office of technology would update Dreamweaver on all the computers, and all of my course materials were obsolete, and that was a pain in the neck. But what kept me up at night was not that. It was all of the students that were in the class that last semester-“Sorry guys, what I taught you doesn't matter anymore because Adobe went and changed the interface.” It's like, is there something more permanent that we can glom on to? Something that's still going to have some truth value to it?  And that's my kind of circling down the staircase into webstandards.
 
 But those are extensible skills. Once you get over that initial threshhold of writing to a computer for another human being, it becomes easier to accept that as the mode of discourse everywhere.
 
-Last threshhold concept- which is to refactor early and refactor often. I don't know how many of you know the verb “refactor,” but it's a good one. It's kind of like revision, but it's different from that. When we refactor a code base, what we want to have happen is the surface of the interface that a user would see, stays pretty constant. We rework the internals so that it's better, faster, easier to read, easier to extend-all of these things- but we don't disrupt the surface. And that's what I have in mind for raising these threshold concepts. How can we take all of the best things that we do in this field but refactor below the surface to come up with pedagogies that are more sustainable, that are thinking about what our students are going to do tomorrow, next week, next semester, next year. And the thing I love the best about refactoring is that we are talking about fixing the root of the problem. It goes back to those sandtraps. It's not like, “How do I get Wordpress to stop doing x?” it's “How do I get a smaller constituent difficulty that avoids x or that treats x in a way that's going to work for what I'm trying to accomplish?”
+Alright. Last threshhold concept- which is to refactor early and refactor often. I don't know how many of you know the verb “refactor,” but it's a good one. It's kind of like revision, but it's different from that. When we refactor a code base, what we want to have happen is the surface of the interface that a user would see, stays pretty constant. We rework the internals so that it's better, faster, easier to read, easier to extend-all of these things- but we don't disrupt the surface. And that's what I have in mind for raising these threshold concepts. How can we take all of the best things that we do in this field but refactor below the surface to come up with pedagogies that are more sustainable, that are thinking about what our students are going to do tomorrow, next week, next semester, next year. And the thing I love the best about refactoring is that we are talking about fixing the root of the problem. It goes back to those sandtraps. It's not like, “How do I get Wordpress to stop doing x?” It's “How do I get a smaller constituent difficulty that avoids x or that treats x in a way that's going to work for what I'm trying to accomplish?”
+
+Alright, so what does this look like in terms of Professional development? [37.35] Maybe nothing. All of those threshhold concepts that I listed, if you don't want to program, you don't want to teach it, you think what I do is an abomination. That's cool. I used to think my role in the field was to drag the sinners down to the river and stick their heads in the code until they saw the light. But I've gotten beyond that. I've grown up a little bit. Just a little bit. I'm still wearing flip-flops. That's fine. You can still use those heuristics. If you're going to just GUI your way to digital bliss, go for it. But use those things
+
+Find a tool that's small, find a tool that's parsimonious.Find things that students are going to be able to use and upgrade on their schedule - Not Adobe's. Not Microsoft's. Let them make those threshholds themselves. So the first - again - embrace the web as the core platform of writing. We have to do this ourselves. If you want to get good at web stuff, and you want to teach it to students 
+
+Word violates that "one thing and do it well." Everytime on twitter somebody's like 'Word just crashed, and I lost all my work!' - that should happen one time to one person, and we should all evolve and say, 'Maybe we don't put our best intellectual labors in Word anymore.'
+
+My next book is all in plain text and goes in different places. And I don't even have to knock on wood. I will not lose a stitch of work. 'Cause not only am I working in that very simple plain-text format, I'm putting everything in version control, and I'm putting it up on Github 
+
+It's too hard to think and to write to let Microsoft screw it up for us. Seems pretty basic.
+
+Alright. Get a Unix. Windows is the outlier. Every iPone, every android device, every Macintosh computer, every pretty much web server out there is running on some form of Unix.
+
+It's not that I don't like windows because Microsoft is the former evil empire, it's just that they're an outlier. You can't get development tools on there. You can't get a decent command-line that uses the pausec standard 
+
+It's just one of those operating systems
+
+If you've got a Mac, congratulations, you should still get a Unix. Something else: BSD, Linux, Ubuntu is a good one, Mint is really cool. Talk to me afterwards, I've got more flavors
+
+I have in bag almost at all times, a Linux that runs on a usb drive. 'Cause I've got a family, an extended family, 
+
+and then they're off and running again. 
+
+[40.54]
 
 ### Transcript Contributors
 * Matthew Heston
