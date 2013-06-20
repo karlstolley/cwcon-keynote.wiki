@@ -1,4 +1,4 @@
-> Transcript of the talk. If you contribute, please note the timestamp where you left off. You can also claim a block of time in advance, if you'd like to avoid accidentally duplicating work; just note it on this page somehow. Be sure also to add your name to the Contributors section at the bottom. Thank you so much! --Karl
+> Transcript of the talk. [The audio file can be found here (MP3)](http://karlstolley.com/talks/cwcon-keynote/audio/stolley-cwcon-kn3.mp3). If you contribute, please note the timestamp where you left off. You can also claim a block of time in advance, if you'd like to avoid accidentally duplicating work; just note it on this page somehow. Be sure also to add your name to the Contributors section at the bottom. Thank you so much! --Karl
 
 # In Search of Troublesome Digital Writing: A Meditation on Difficulty
 
